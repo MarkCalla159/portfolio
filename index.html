@@ -229,6 +229,7 @@
 
     .hero h1 {
       max-width: 760px;
+      opacity: 1;
       color: var(--text);
       font-family: "Quicksand", sans-serif;
       font-size: clamp(3rem, 6vw, 5.6rem);
@@ -243,6 +244,7 @@
     }
 
     .hero-copy {
+      opacity: 1;
       margin-top: 23px;
       color: var(--muted);
       font-size: clamp(.9rem, 1.5vw, 1.12rem);
@@ -255,6 +257,7 @@
     }
 
     .hero-button {
+      opacity: 1;
       margin-top: 22px;
       animation: enter-scale .7s .78s var(--ease) both;
     }
@@ -330,7 +333,7 @@
       border: 1px solid var(--border);
       border-radius: 19px;
       background: rgba(19, 45, 70, .88);
-      opacity: 0;
+      opacity: 1;
       animation: enter-up .65s var(--ease) forwards;
       transition: .3s ease;
     }
@@ -764,6 +767,15 @@
       * {
         animation: none !important;
         transition: none !important;
+      }
+
+      .hero h1,
+      .hero-copy,
+      .hero-button,
+      .project {
+        opacity: 1 !important;
+        transform: none !important;
+        clip-path: none !important;
       }
     }
   </style>
